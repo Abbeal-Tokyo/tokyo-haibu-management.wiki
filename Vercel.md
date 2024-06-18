@@ -3,8 +3,10 @@
 Haibu is deploted here: https://tokyo-haibu-management.vercel.app/
 
 ### Access
-We use a free version of Vercel with an unique credential. <br/>
-For credential, ask Pauline ([pauline.achard@abbeal.com](mailto:pauline.achard@abbeal.com))
+> https://vercel.com/abbeal-tokyo/tokyo-haibu-management
+
+We use a free accont of Vercel with an unique credential. <br/>
+To access to Vercel, ask Pauline ([pauline.achard@abbeal.com](mailto:pauline.achard@abbeal.com))
 
 ### Database
 
