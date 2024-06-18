@@ -1,6 +1,8 @@
 **Welcome to the tokyo-haibu-management wiki!**
 
 Haibu is a tool to manage Tokyo Hive. Future events, office life... all is in Haibu !
+> https://tokyo-haibu-management.vercel.app/en
+<br/>
 
 ### What is Haibu ? ###
 
