@@ -10,6 +10,7 @@ An Haibu google project has been set on the google console here:
 https://console.cloud.google.com/apis/credentials/consent?project=haibu-426705
 * Application is accessible to any user with **email address of domain @abbeal.com**
 * User support email: pauline.achard@abbeal.com
+> 📝 Support email is the contact displayed on connection screen. It can't be updated. We may need to create a new project on Google Console to update this value
 
 ### Haibu client
 For development purpose, one client configuration (Haibu test) has been set.
