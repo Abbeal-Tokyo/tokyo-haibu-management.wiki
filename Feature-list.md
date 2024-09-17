@@ -2,7 +2,7 @@
 (Based on [App gestion de la ruche](https://docs.google.com/document/d/1BHeraqgJxOU4evCW4TZDoqmhvaABkMB5HyGcWRlVHCo/edit#heading=h.x5hiqcj50k7d))
 
 ### Calendrier
-- [ ] Afficher les futurs events
+- [X] Afficher les futurs events
 - [ ] Afficher les personnes présentes au bureau (?)
 - [ ] Permettre au user de déclarer quels jours ils sont au bureau
 - [ ] Afficher un calendrier avec vue personnalisable (jour/semaine/mois)
@@ -13,7 +13,7 @@
    - [ ] Noter un lieu
    - [ ] Supprimer un lieu
 - [ ] Liste des events à venir
-   - [ ] Créer un event (nom, date, lieu, type, personne(s) en charge)
+   - [X] Créer un event (nom, date, lieu, type, personne(s) en charge)
    - [ ] Modifier un event
    - [ ] Supprimer un event
    - [ ] Déclarer ma présence à l’event/ liste des participants
